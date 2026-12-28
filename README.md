@@ -1,6 +1,10 @@
-# Team 313 4.4
+# Team 313 4.5
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 4.5 · Command post interiors
+
+Capture East Base and West Fort inside their control rooms. At the Airfield, use the open hangar. Green lights mark permanent entrances. An orange X marks a second route through a breakable panel. Gunfire opens the shortcut for the entire squad. Enemy routes update when the wall breaks.
 
 ## 4.4 · Four-seat helicopters and rovers
 
@@ -129,7 +133,7 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 4.1.
+Refresh all devices before joining to load the same game version.
 
 ## Campaign
 
