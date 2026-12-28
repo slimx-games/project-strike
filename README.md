@@ -1,4 +1,4 @@
-# Project Strike 3.6
+# Project Strike 3.7
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
 
@@ -9,6 +9,10 @@ Adaptive tablet rendering caps both the 3D surface and the HUD. Enable FPS in Se
 ## 3.6
 
 Jump while moving forward against a low crate to mantle it. Reload and running poses, breakable fencing, debris, smoke, moving fog banks, storms and directional sounds react to terrain and cover.
+
+## 3.7
+
+Squads share short-lived sightings, react to repeated fire, retreat behind cover and reposition armor. Move after shooting, intercept a marked reinforcement caller or shoot the red scout drone before it relays a sighting.
 
 ## Play with friends
 
@@ -76,7 +80,7 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 3.6.
+Refresh the page before playing together so everyone uses version 3.7.
 
 ## Campaign
 
