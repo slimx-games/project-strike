@@ -1,4 +1,4 @@
-# Project Strike 3.9
+# Project Strike 4.0
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
 
@@ -21,6 +21,12 @@ Choose Operations to play Extraction, Special Operations, Search and Destroy, In
 ## 3.9
 
 Earn 50 ranks and choose new specialists and uniforms in Operators. In Gear → Gunsmith, unlock a loader, stock or sight for each weapon at 5, 12 and 25 eliminations. Specialist perks and these attachments apply in solo and co-op. The service record shows daily and weekly XP challenges and online totals. Use Transfer progress to copy a save code between browsers. Importing keeps higher totals and checkpoints. Room credentials and friend lists stay local.
+
+## 4.0
+
+Open World introduces Kestrel Valley, a connected 412 × 412 m region with 12 districts. Take a rover through the mountain tunnel, investigate the relay bunker under the ridge, fly from South Camp to the airport, or scout the villages and command posts with a drone. Pick your route on the district map. Generated objectives keep coming until your squad leaves. Hold Interact on foot in any green circle for three seconds to extract and bank your discovery and mission bonuses. Play alone, in local split screen, or in a room with up to four people.
+
+Use I or LB/L1 to board and dismount. Fly with movement plus Space/C or your jump/crouch controls. Land first. Z or D-pad left launches or recalls the drone. Fire to tag nearby enemies. M or LB/L1 + D-pad left opens the district map. On touchscreens use the map, interact and drone icons. Select Auto graphics on iPad.
 
 ## Play with friends
 
@@ -88,7 +94,7 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 3.9.
+Refresh the page before playing together so everyone uses version 4.0.
 
 ## Campaign
 
