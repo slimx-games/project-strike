@@ -28,6 +28,8 @@ Open World introduces Kestrel Valley, a connected 412 × 412 m region with 12 di
 
 Use I or LB/L1 to board and dismount. Fly with movement plus Space/C or your jump/crouch controls. Land first. Z or D-pad left launches or recalls the drone. Fire to tag nearby enemies. M or LB/L1 + D-pad left opens the district map. On touchscreens use the map, interact and drone icons. Select Auto graphics on iPad.
 
+On browsers without hardware acceleration, Auto adjusts the 3D resolution independently of the HUD. The sky fades into the horizon panorama as you tilt the view.
+
 ## Play with friends
 
 1. Open **Multiplayer → Create room**. Pick a mode and map, then create the room. For a specific campaign chapter, use **Campaign → Online**.

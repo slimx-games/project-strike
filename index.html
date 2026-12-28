@@ -566,12 +566,35 @@ gl_FragColor=vec4(c,1.);`)}
 }
 function drawSkyImage(m,cam,W,H,fx,fy,cx,cy,pix){
 let src=new Uint32Array(m.scape.data.buffer),buf=new Uint32Array(pix.buffer),a=-cam.rotation.y;
-let xp=new Int32Array(W),yd=new Float32Array(W);
-for(let x=0;x<W;x++){let q=(x-cx)/fx,l=(Math.atan(q)+a)*.63661977+.39;xp[x]=Math.floor((1-Math.abs((l-2*Math.floor(l/2))-1))*1279);yd[x]=1/Math.sqrt(1+q*q)}
-let maxY=clamp(Math.ceil(cy+fy*Math.tan(cam.rotation.x+.045)),0,H);
+const lut=m.skyLookup?.width===W?m.skyLookup:(m.skyLookup={width:W,xp:new Int32Array(W),yd:new Float32Array(W)});
+const {xp,yd}=lut;
+if(lut.fx!==fx||lut.a!==a||lut.cx!==cx){
+ lut.fx=fx;lut.a=a;lut.cx=cx;
+ for(let x=0;x<W;x++){
+  const q=(x-cx)/fx,l=(Math.atan(q)+a)*.63661977+.39;
+  xp[x]=Math.floor((1-Math.abs((l-2*Math.floor(l/2))-1))*1279);yd[x]=1/Math.sqrt(1+q*q)
+ }
+}
+const maxY=clamp(Math.ceil(cy+fy*Math.tan(cam.rotation.x+.045)),0,H);
+const edge=Math.min(yd[0],yd[W-1]);
 for(let y=0;y<maxY;y++){
-let v=Math.atan((cy-y)/fy)+cam.rotation.x;
-for(let x=0;x<W;x++){let h=Math.min(255,Math.max(0,Math.floor(243-338*v*yd[x])));buf[y*W+x]=src[1280*h+xp[x]]}}
+ const v=Math.atan((cy-y)/fy)+cam.rotation.x,slope=338*v;
+ // Leave the procedural sky above the panorama intact. Fade through its
+ // upper rows so the last horizontal strip never stretches to the zenith.
+ if(slope*edge>=243)continue;
+ for(let x=0;x<W;x++){
+  const h=243-slope*yd[x];
+  if(h<=0)continue;
+  const j=y*W+x,k=1280*Math.min(255,h|0)+xp[x];
+  if(h>=48){buf[j]=src[k];continue}
+  const a=h/48,weight=a*a*(3-2*a);
+  const old=buf[j],next=src[k];
+  const r=(old&255)*(1-weight)+(next&255)*weight;
+  const g=(old>>8&255)*(1-weight)+(next>>8&255)*weight;
+  const b=(old>>16&255)*(1-weight)+(next>>16&255)*weight;
+  buf[j]=0xff000000|(b<<16)|(g<<8)|(r|0)
+ }
+}
 }
 // Source pixels of the visible tip in each 1536 by 1024 cutout.
 const tipPixels=[[556,278],[541,302],[538,286]];
