@@ -1,6 +1,12 @@
-# Team 313 4.5
+# Team 313 4.6
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 4.6 · Two tools and shared supplies
+
+In Valley Campaign, choose two tools. The drone scouts, the medical pack gives stronger healing, the repair kit restores vehicles and a breach charge opens a side route and stuns nearby guards. Every player starts with a bandage. Passive health regeneration is disabled in this mode.
+
+Use H, N for the second keyboard player, D-pad up or the labelled touch button to use the appropriate item. Z or D-pad left operates the drone. Follow Track supplies on the district map to a crate. Restocking refills tools for the squad and adds a shared bandage. Extract to keep remaining shared supplies.
 
 ## 4.5 · Command post interiors
 
