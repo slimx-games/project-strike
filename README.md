@@ -1,6 +1,22 @@
-# Project Strike 2.0
+# Project Strike 2.1
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## Finding your objective
+
+The minimap shows the whole arena, with north at the top. On foot, follow the **cyan route** around obstacles. The cyan arrow shows the next turn and its distance. The **orange diamond** marks your destination. An **orange crosshair** marks a target you can attack from a distance.
+
+| Map | Size |
+| --- | --- |
+| Iron Harbour | 172 × 172 m |
+| Frozen Base | 188 × 188 m |
+| Shadow City | 196 × 196 m |
+| Red Canyon | 192 × 192 m |
+| Coral Bay | 176 × 176 m |
+
+Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
+
+Refresh the page before playing together so everyone uses version 2.1.
 
 ## Campaign
 
