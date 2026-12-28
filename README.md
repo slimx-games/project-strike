@@ -1,6 +1,12 @@
-# Project Strike 2.6
+# Project Strike 3.0
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## Operation Eclipse
+
+Eight chapters take you through 49 sectors and 156 waves. Complete Chapter 8 to unlock Campaign Plus, retain your equipment, add Storm and Nova to the campaign and face shorter time limits and stronger opposition. Start a fresh chapter to apply the new rules. Select any map from the lobby to explore it without unlocking its campaign chapter first.
+
+Auto graphics adjusts detail and resolution on WebGL devices. Choose Fast in Settings to reduce rendering work. Split screen shares the scenery, weather and effects between both views.
 
 ## Headquarters
 
@@ -8,9 +14,9 @@ Open Campaign → Headquarters. Spend credits from chapters, stars and intel fil
 
 ## Firing range and drones
 
-Choose Campaign → Firing range to try the RPG, grenades and new weapons without changing your progress. Switch weapons with Q. The Whisper pistol, crossbow, Arc-3 launcher and Kestrel marksman rifle unlock after Chapters 1–4 respectively.
+Choose Campaign → Firing range to try all 12 ranged weapons, grenades and three drones without changing your progress. Switch weapons with Q. The Whisper pistol, crossbow, Arc-3 launcher and Kestrel marksman rifle unlock after Chapters 1–4 respectively.
 
-Tap the map icon, press M (F2 on a shared keyboard), or hold LB/L1 and press D-pad left. Place up to five waypoints and choose Investigate or Patrol. Select Recall for an early return. The squad shares one drone. Press Z or D-pad left to launch it or switch between manual and automatic flight. Jump and crouch change altitude, aim zooms, vision changes the camera filter and fire tags nearby enemies. Guardian and Falcon can use Special to disrupt. Falcon fires 12 manual shots and uses Mark for tagging. Try all three models in the firing range.
+Tap the map icon, press M (F2 on a shared keyboard), or hold LB/L1 and press D-pad left. Place up to five waypoints and choose Investigate or Patrol. Select Recall for an early return. The squad shares one drone. Press Z or D-pad left to launch it or switch between manual and automatic flight. Jump and crouch change altitude, aim zooms, vision changes the camera filter and fire tags nearby enemies. Scout, Guardian and Falcon last up to 60, 50 and 40 seconds before upgrades, including the return flight. Guardian and Falcon can use Special to disrupt. Falcon fires 12 manual shots and uses Mark for tagging. Try all three models in the firing range.
 
 ## Finding your objective
 
@@ -25,10 +31,11 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 | Coral Bay | 176 × 176 m |
 | Ghost Forest | 194 × 194 m |
 | Black Summit | 200 × 200 m |
+| Eclipse Foundry | 204 × 204 m |
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 2.6.
+Refresh the page before playing together so everyone uses version 3.0.
 
 ## Campaign
 
@@ -43,14 +50,15 @@ Choose **Campaign** and select **Solo**, **Split screen**, **Two devices** or **
 | 5 · Leviathan | 24 | 26 min | Hack the jammer, fight five tanks and escape Coral Bay | Endless mode and Ghost Forest |
 | 6 · Under the Canopy | 24 | 29 min | Scan the forest beacon by drone or approach on foot, rescue the guide and escort the convoy | Falcon armed drone |
 | 7 · Dead Frequency | 29 | 33 min | Reboot both relays within 40 seconds and secure extraction | One extra rocket |
+| 8 · Operation Eclipse | 35 | 39 min | Disable Umbra, survive two signal blackouts and escape in 155 seconds | Campaign Plus, Storm and Nova |
 
-Only RPG rounds damage tanks. Leave the red circle before impact. If you run out of rockets, three more arrive after nine seconds. Use the shared drone within 18 meters of the jammer and during the final boss fight to drop Leviathan’s shield for ten seconds. Chapter 4 allows three respawns per sector and chapter 5 allows two. In Standard, each additional teammate adds a shared respawn in those chapters. Resume the last checkpoint if you run out.
+Only RPG rounds damage tanks. Leave the red circle before impact. If you run out of rockets, three more arrive after nine seconds. Use the shared drone within 18 meters of the jammer and during boss fights to drop the shield for ten seconds. Umbra briefly jams the signal at two health thresholds. Wait for a new scan before firing. Chapter 4 allows three respawns per sector and chapters 5–8 allow two. In Standard, each additional teammate adds a shared respawn in those chapters. Resume the last checkpoint if you run out.
 
 ## Field guide
 
 Stay within 13 m of the convoy to move it. Destroy radar dishes with gunfire or scan beside them. Use the green cross on the map to refill ammunition and the blue diamond to find your armored car. Press the drone key again during a scan to fly the drone and fire to mark targets. Watch for red impact zones during extraction.
 
-Find 41 intel files and open the service record from your badge to see medals, weapon mastery and daily and weekly goals. Veteran increases incoming damage by 38% and allows one shared respawn per sector. Complete Chapter 5 to unlock Endless.
+Find 49 intel files and open the service record from your badge to see medals, weapon mastery and daily and weekly goals. Veteran increases incoming damage by 38% and allows one shared respawn per sector. Complete Chapter 5 to unlock Endless.
 
 ## Controls
 
