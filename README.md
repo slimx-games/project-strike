@@ -1,6 +1,12 @@
-# Project Strike 2.1
+# Project Strike 2.3
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## Firing range and drones
+
+Choose Campaign → Firing range to try the RPG, grenades and new weapons without changing your progress. Switch weapons with Q. The Whisper pistol, crossbow, Arc-3 launcher and Kestrel marksman rifle unlock after Chapters 1–4 respectively.
+
+Tap the map icon, press M (F2 on a shared keyboard), or hold LB/L1 and press D-pad left. Place up to five waypoints and choose Investigate or Patrol. Select Recall for an early return. The squad shares one drone. Press Z or D-pad left to launch it or switch between manual and automatic flight. Jump and crouch change altitude, aim zooms, vision changes the camera filter and fire tags nearby enemies. Guardian and Falcon can use Special to disrupt. Falcon fires 12 manual shots and uses Mark for tagging. Try all three models in the firing range.
 
 ## Finding your objective
 
@@ -16,7 +22,7 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 2.1.
+Refresh the page before playing together so everyone uses version 2.3.
 
 ## Campaign
 
