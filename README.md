@@ -1,6 +1,10 @@
-# Project Strike 2.3
+# Project Strike 2.6
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## Headquarters
+
+Open Campaign → Headquarters. Spend credits from chapters, stars and intel files on armour, drone flight time, vehicle durability and ammunition. You can refund upgrades. Pick a starting weapon and select the first objective area. Checkpoints retain their route. The host chooses the squad loadout and difficulty. In Realistic, use green supply crates to heal and the drone to locate opponents. There are no respawns.
 
 ## Firing range and drones
 
@@ -19,10 +23,12 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 | Shadow City | 196 × 196 m |
 | Red Canyon | 192 × 192 m |
 | Coral Bay | 176 × 176 m |
+| Ghost Forest | 194 × 194 m |
+| Black Summit | 200 × 200 m |
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 2.3.
+Refresh the page before playing together so everyone uses version 2.6.
 
 ## Campaign
 
@@ -34,7 +40,9 @@ Choose **Campaign** and select **Solo**, **Split screen**, **Two devices** or **
 | 2 · Behind Enemy Lines | 9 | 16 min | Infiltrate Frozen Base, restore the radios and survive the helicopter | Sniper rifle, scope and suppressor |
 | 3 · Blackout | 11 | 20 min | Upload the codes and defeat Warden | RPG, Aureus, gold finish and Viper |
 | 4 · Iron Divide | 18 | 23 min | Break through three tank positions in Red Canyon | Atlas-72 machine gun |
-| 5 · Leviathan | 24 | 26 min | Hack the jammer, fight five tanks and escape Coral Bay | Campaign completion |
+| 5 · Leviathan | 24 | 26 min | Hack the jammer, fight five tanks and escape Coral Bay | Endless mode and Ghost Forest |
+| 6 · Under the Canopy | 24 | 29 min | Scan the forest beacon by drone or approach on foot, rescue the guide and escort the convoy | Falcon armed drone |
+| 7 · Dead Frequency | 29 | 33 min | Reboot both relays within 40 seconds and secure extraction | One extra rocket |
 
 Only RPG rounds damage tanks. Leave the red circle before impact. If you run out of rockets, three more arrive after nine seconds. Use the shared drone within 18 meters of the jammer and during the final boss fight to drop Leviathan’s shield for ten seconds. Chapter 4 allows three respawns per sector and chapter 5 allows two. In Standard, each additional teammate adds a shared respawn in those chapters. Resume the last checkpoint if you run out.
 
@@ -42,7 +50,7 @@ Only RPG rounds damage tanks. Leave the red circle before impact. If you run out
 
 Stay within 13 m of the convoy to move it. Destroy radar dishes with gunfire or scan beside them. Use the green cross on the map to refill ammunition and the blue diamond to find your armored car. Press the drone key again during a scan to fly the drone and fire to mark targets. Watch for red impact zones during extraction.
 
-Find 26 intel files and open the service record from your badge to see medals, weapon mastery and daily and weekly goals. Hardcore increases incoming damage by 38% and allows one shared respawn per sector. Complete Chapter 5 to unlock Endless.
+Find 41 intel files and open the service record from your badge to see medals, weapon mastery and daily and weekly goals. Veteran increases incoming damage by 38% and allows one shared respawn per sector. Complete Chapter 5 to unlock Endless.
 
 ## Controls
 
