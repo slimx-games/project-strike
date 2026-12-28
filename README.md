@@ -1,6 +1,14 @@
-# Project Strike 4.1
+# Team 313 4.2
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 4.2 · Team 313 and Valley Campaign
+
+Choose Open World → Valley Campaign. Solo and local split screen use a device save. Online with friends opens a private world for 2–4 people. Share the invite or QR code. Each new seat defaults to Ali, Hashim, Hadi and Noor in that order. Custom names are preserved.
+
+Rescue the scout in Old Town. Take out the relay or head directly to East Base for a tougher fight. Stay at the flag and clear guards from the capture area. All survivors meet at one green exit and use Interact to save. You can also leave after the rescue, then resume later. A defeat keeps the previous save. Return through the same menu and share a fresh invite. Free roam is unchanged.
+
+Keep the private recovery key separate from the invitation. Enter it under Recovery key on another device to load your online campaign. The previous checkpoint can also be restored there. No game account is required.
 
 ## 4.1 · Flight and navigation
 
