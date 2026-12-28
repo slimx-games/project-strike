@@ -1,6 +1,10 @@
-# Team 313 4.2
+# Team 313 4.3
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 4.3 · Reinforcements on the move
+
+Take the direct route and a truck approaches from the north. Follow the red marker and intercept it before its crew gets out. Disabling the relay prevents the convoy. Nearby guards react to gunfire, search the last reported position and return to patrol when contact is lost.
 
 ## 4.2 · Team 313 and Valley Campaign
 
