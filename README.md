@@ -1,6 +1,23 @@
-# Project Strike 4.0
+# Project Strike 4.1
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 4.1 · Flight and navigation
+
+The range and bearing now sit below the minimap. The orange arrow points to your objective, the cyan arrow points to the next turn on foot and green guides you to extraction. A thin ground ring shows where to stand. When you fly the drone, the range is measured from the drone.
+
+| Action | Touch | Keyboard | Xbox / PlayStation |
+| --- | --- | --- | --- |
+| Enter a helicopter | Board helicopter | I | LB / L1 |
+| Climb or descend | Up or down arrow | Space / C | A and B / Cross and Circle |
+| Land and dismount | Land & exit | I | LB / L1 |
+| Abort automatic descent | Cancel landing | I | LB / L1 |
+
+Fly over clear ground and activate the landing control once. The helicopter slows, descends and puts you on foot. If the warning appears, move clear of roofs, vehicles and people and try again. On the ground, the same control exits immediately. Split-screen keyboard players use L and I respectively.
+
+The playable area stays 412 × 412 m. Forests and mountain ridges extend beyond it. Vehicles slow when approaching the boundary head-on. Turn away or reverse to continue.
+
+Alert increases after two and five jobs. On file-copy and hold missions, watch the countdown for a counterattack by surviving guards. Scout the approaches with the drone and decide when to leave. Extracting awards 40 extra XP per job from the third through fifth and 90 per job from the sixth onward. The district map shows the bonus at stake.
 
 ## 3.5
 
@@ -26,7 +43,7 @@ Earn 50 ranks and choose new specialists and uniforms in Operators. In Gear → 
 
 Open World introduces Kestrel Valley, a connected 412 × 412 m region with 12 districts. Take a rover through the mountain tunnel, investigate the relay bunker under the ridge, fly from South Camp to the airport, or scout the villages and command posts with a drone. Pick your route on the district map. Generated objectives keep coming until your squad leaves. Hold Interact on foot in any green circle for three seconds to extract and bank your discovery and mission bonuses. Play alone, in local split screen, or in a room with up to four people.
 
-Use I or LB/L1 to board and dismount. Fly with movement plus Space/C or your jump/crouch controls. Land first. Z or D-pad left launches or recalls the drone. Fire to tag nearby enemies. M or LB/L1 + D-pad left opens the district map. On touchscreens use the map, interact and drone icons. Select Auto graphics on iPad.
+Use I or LB/L1 to board and dismount. Fly with movement plus Space/C or your jump/crouch controls. Use Interact in flight to land and exit. Z or D-pad left launches or recalls the drone. Fire to tag nearby enemies. M or LB/L1 + D-pad left opens the district map. On touchscreens use the map, interact and drone icons. Select Auto graphics on iPad.
 
 On browsers without hardware acceleration, Auto adjusts the 3D resolution independently of the HUD. The sky fades into the horizon panorama as you tilt the view.
 
@@ -96,7 +113,7 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 4.0.
+Refresh the page before playing together so everyone uses version 4.1.
 
 ## Campaign
 
