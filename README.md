@@ -1,6 +1,10 @@
-# Team 313 4.3
+# Team 313 4.4
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 4.4 · Four-seat helicopters and rovers
+
+Approach a stopped vehicle and use Interact to board. The first player drives. The second aims and fires the mounted gun. Two passengers can ride along. Watch the hull and heat gauges. Passengers can request landing in flight. If a pilot disconnects, a remaining crew member takes the controls. Destroyed vehicles eject survivors onto reachable ground.
 
 ## 4.3 · Reinforcements on the move
 
