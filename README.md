@@ -1,4 +1,4 @@
-# Project Strike 3.8
+# Project Strike 3.9
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
 
@@ -17,6 +17,10 @@ Squads share short-lived sightings, react to repeated fire, retreat behind cover
 ## 3.8
 
 Choose Operations to play Extraction, Special Operations, Search and Destroy, Invasion, Stealth or Convoy Ambush. Pick your map and difficulty, then play solo, in local split screen or in a room with up to four people. Stay inside a marker to interact. Shoot the cargo vehicle in Convoy Ambush, then recover the cargo and leave.
+
+## 3.9
+
+Earn 50 ranks and choose new specialists and uniforms in Operators. In Gear → Gunsmith, unlock a loader, stock or sight for each weapon at 5, 12 and 25 eliminations. Specialist perks and these attachments apply in solo and co-op. The service record shows daily and weekly XP challenges and online totals. Use Transfer progress to copy a save code between browsers. Importing keeps higher totals and checkpoints. Room credentials and friend lists stay local.
 
 ## Play with friends
 
@@ -84,7 +88,7 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 3.8.
+Refresh the page before playing together so everyone uses version 3.9.
 
 ## Campaign
 
