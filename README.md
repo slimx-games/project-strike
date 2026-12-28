@@ -1,6 +1,16 @@
-# Team 313 4.6
+# Team 313 5.0
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 5.0 · Last Light
+
+Choose the order of the three strongholds in Valley Campaign. East Base gives a forward spawn, West Fort adds medical supplies and a reserve, and the Airfield adds a field helicopter. Hold the flag through a counterattack. Stay together at one green exit and use Interact to confirm the capture. The next deployment starts with your saved territory.
+
+After all three captures, choose Last Light. You can optionally link three beacons first to reduce the jammer's health and remove one ambush. Hold the tunnel, stop the moving truck before it escapes, secure its cargo on foot and escort it to South Camp. Stay within 14 m to keep it moving. Extract to finish. A failed operation leaves previous captures intact.
+
+Refresh every device to 5.0 before joining. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
+
+On a tablet, enable FPS in Settings before launch. The pause menu shows median FPS, time sampled and the percentage of frames within 40 ms. These measurements stay on your device. The test target is 30 FPS or better with at least 95% of frames within 40 ms over 30 minutes. Use Auto graphics. A high Relay reading indicates network delay even when the frame rate is good.
 
 ## 4.6 · Two tools and shared supplies
 
@@ -18,7 +28,7 @@ Approach a stopped vehicle and use Interact to board. The first player drives. T
 
 ## 4.3 · Reinforcements on the move
 
-Take the direct route and a truck approaches from the north. Follow the red marker and intercept it before its crew gets out. Disabling the relay prevents the convoy. Nearby guards react to gunfire, search the last reported position and return to patrol when contact is lost.
+Take the direct route and a truck approaches along a service road. Follow the red marker and intercept it before its crew gets out. Disabling the relay prevents the convoy. Nearby guards react to gunfire, search the last reported position and return to patrol when contact is lost.
 
 ## 4.2 · Team 313 and Valley Campaign
 
