@@ -1,6 +1,39 @@
-# Project Strike 3.0
+# Project Strike 3.4
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## Play with friends
+
+1. Open **Multiplayer → Create room**. Pick a mode and map, then create the room. For a specific campaign chapter, use **Campaign → Online**.
+2. Select **Share invite**, copy the link, or let your friend scan the QR code. They choose their name and **Join room**. The six-digit code also works under **Multiplayer → Join room**. The host approves code-only requests in private rooms.
+3. Guests choose **Ready up**. The host chooses **Start**. Each device has its own full screen. Keep the game tab open.
+4. After the match, the host can choose **Rematch** or advance a successful campaign. Guests ready up again in the same room.
+
+| Mode | Online players | Joining |
+| --- | --- | --- |
+| Team battle and Free for all | 1–8 | Empty seats use bots. Join during the match if the room is unlocked. |
+| Duel | 2 | Before the match |
+| Campaign, Missions, Capture the flag, Survival and Endless survival | 2–4 | Before the match |
+
+**Quick match** lists public rooms. Choose **Find match** to join an open room in your mode or create one if none is available. The host sets the map and rules. **Split screen** stays offline for two people sharing a keyboard or controllers.
+
+### Returning to a match
+
+Refresh in the same tab to reclaim your seat for up to 60 seconds after losing a connection. Leaving intentionally releases it. A remaining player can take over as host, continuing from the most recent shared state. AI can take over an absent player's position. A short rollback is possible. If every player leaves, the room closes.
+
+### Friends, squads and communication
+
+Use **Add friend** or **Save squad** in the room. To invite a saved group again, open **Friends & squads**, choose **Play together**, create the room and select **Invite squad**. Invitations appear for 90 seconds under **Friends & squads** for players who also saved the sender. You can always share a fresh room link. Friends, groups, progress and match rankings are stored in the current browser. Room win totals reset when the room closes.
+
+Pause to send a team call, mark your position, or manage teammates. Voice is optional and off by default. Each participant must turn it on and grant microphone access over HTTPS. Audio needs a direct WebRTC connection. Mute individual players from the roster or turn voice off to stop sharing.
+
+### Connections and privacy
+
+GitHub Pages serves the game. The [room service](https://project-strike-rooms.slimx-0334.chatgpt.site/) pairs browsers and relays game state when needed. The connection label shows P2P or Relay with approximate round-trip time. Relayed play can have more delay. The host simulates the match. These are casual games without server-verified competitive rankings.
+
+Direct connections use Cloudflare STUN and may reveal your network address to other players. Use a nickname. The service processes room access keys, temporary invites, player names, pseudonymous identifiers, connection setup messages and match data. Share a private link only with people you trust. Anyone with it can join an unlocked room with space during its one-hour lifetime. **New link** invalidates the old one. Lock to prevent new joins, or remove a player using the roster.
+
+For local Wi-Fi play the full source package includes an optional Node.js 24 server. **Manual connection** keeps the older direct pairing tools available.
 
 ## Operation Eclipse
 
@@ -35,11 +68,11 @@ The minimap shows the whole arena, with north at the top. On foot, follow the **
 
 Training stays compact. The game checks that ground objectives connect to the starting area. As you move, it activates nearby scenery in 24 m sections. Major cover and collision checks stay active everywhere, even offline.
 
-Refresh the page before playing together so everyone uses version 3.0.
+Refresh the page before playing together so everyone uses version 3.4.
 
 ## Campaign
 
-Choose **Campaign** and select **Solo**, **Split screen**, **Two devices** or **Online squad**. Press **Deploy** after the briefing. Clear each wave and hold the orange circle. You keep capture progress when you move to cover. Fresh runs randomize routes, guard positions and enemy squads. Checkpoints keep the same route in the same browser when storage is available.
+Choose **Campaign** and select **Solo**, **Split screen** or **Online**. In solo and split screen, press **Deploy** after the briefing. In a room, ready up and the host starts the squad together. Clear each wave and hold the orange circle. You keep capture progress when you move to cover. Fresh runs randomize routes, guard positions and enemy squads. Checkpoints keep the same route in the same browser when storage is available.
 
 | Chapter | Waves | Time limit | Objective | Reward |
 | --- | ---: | --- | --- | --- |
@@ -78,22 +111,6 @@ Find 49 intel files and open the service record from your badge to see medals, w
 
 Use WASD or the arrow keys to move. Press R to reload and P to pause. Touch buttons appear as equipment unlocks. See **Settings** for more controls.
 
-## Online squad for 2–4 players
-
-1. Open **Campaign → Online squad** on each device. The host chooses a chapter and selects **Create room**.
-2. Share the six digits privately. Guests select **Join**, enter the digits and select **Connect**.
-3. When everyone appears, the host selects **Deploy squad**. Everyone selects **Deploy**. Keep the host tab active.
-
-Two players capturing together increase capture speed by 35%. Interact beside a teammate to share 20 rounds or hold for two seconds to revive them before the 12-second countdown ends.
-
-Online squad loads PeerJS from jsDelivr when connecting. PeerJS pairs devices and gameplay uses direct WebRTC. This mode is experimental. Restricted networks can prevent direct pairing. If the connection times out, try split screen or the optional local network server in the full offline package. GitHub Pages serves the static game.
-
-## Split screen and Two devices
-
-Split screen supports a shared keyboard or controllers. For two devices the host selects **Create room** and shares the invitation privately. The other player selects **Join**, pastes the invitation, chooses **Connect**, and sends the reply back to the host. The host pastes the reply and chooses **Connect**. Both players choose **Deploy**.
-
-Two-device mode uses a direct WebRTC connection with Cloudflare STUN. Some networks block direct connections. Two devices uses a separate invitation and reply on this site.
-
 ## Credits
 
-The HTML file includes the game, artwork, Three.js and fonts, including the license notices for Three.js, Barlow Condensed and Inter.
+The HTML file includes the game, artwork, Three.js, the QR encoder by Kazuhiko Arase and fonts, including the license notices for Three.js, Barlow Condensed and Inter.
