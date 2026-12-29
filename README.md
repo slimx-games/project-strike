@@ -1,6 +1,14 @@
-# Team 313 5.0
+# Team 313 5.1
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 5.1 · Red Canyon and campaign HUD
+
+The area around the crosshair stays clear. The orange row under the minimap gives the direct distance and bearing to the target. The cyan row guides you to the next turn or a firing position. The compact header combines the clock, objective, sector, wave and remaining enemies. Open Pause → Controls for the full input list.
+
+Each orange armor segment represents one remaining RPG hit. The weapon prompt shows the range limit of 135 m, blocked sightlines, shield status and available rockets. Equip the RPG with X, K for the second keyboard player, D-pad down on a controller or the highlighted RPG button on touchscreens. Realistic mode has no respawns. Check the briefing or pause menu for the current sector rules and radio interference.
+
+Red Canyon now has irregular sandstone formations, shaded outposts, rock debris and desert plants. The collision system uses the same faces as the visible rock. Nearby ground detail streams in as you move. All players should refresh to 5.1 before joining a room.
 
 ## 5.0 · Last Light
 
@@ -8,7 +16,7 @@ Choose the order of the three strongholds in Valley Campaign. East Base gives a 
 
 After all three captures, choose Last Light. You can optionally link three beacons first to reduce the jammer's health and remove one ambush. Hold the tunnel, stop the moving truck before it escapes, secure its cargo on foot and escort it to South Camp. Stay within 14 m to keep it moving. Extract to finish. A failed operation leaves previous captures intact.
 
-Refresh every device to 5.0 before joining. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
+Refresh every device to 5.1 before joining. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
 
 On a tablet, enable FPS in Settings before launch. The pause menu shows median FPS, time sampled and the percentage of frames within 40 ms. These measurements stay on your device. The test target is 30 FPS or better with at least 95% of frames within 40 ms over 30 minutes. Use Auto graphics. A high Relay reading indicates network delay even when the frame rate is good.
 
@@ -134,7 +142,7 @@ Tap the map icon, press M (F2 on a shared keyboard), or hold LB/L1 and press D-p
 
 ## Finding your objective
 
-The minimap shows the whole arena, with north at the top. On foot, follow the **cyan route** around obstacles. The cyan arrow shows the next turn and its distance. The **orange diamond** marks your destination. An **orange crosshair** marks a target you can attack from a distance.
+The minimap shows the whole arena, with north at the top. On foot, follow the **cyan route** around obstacles. The cyan arrow shows the next turn and its distance. The **orange diamond** marks your destination. The **orange arrow** below the map points directly toward your objective.
 
 | Map | Size |
 | --- | --- |
