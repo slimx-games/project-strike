@@ -29,6 +29,7 @@ The draft predates the 6.1 controls release. Complete its remaining precision wo
 
 ## Release log
 
+- **6.6** Shadow City signal exchange. See the [player guide](README.md) for controls and details.
 - **6.5** Sound and weapon handling. See the [player guide](README.md) for controls and details.
 - **6.4** Movement and vaults. See the [player guide](README.md) for controls and details.
 - **6.3** Enemy squads and last sightings. See the [player guide](README.md) for controls and details.
