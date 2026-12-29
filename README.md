@@ -1,8 +1,14 @@
-# Team 313 7.0
+# Team 313 7.0.1
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
 
 [Campaign roadmap and validation criteria](ROADMAP.md)
+
+## 7.0.1 · Equipment rendering
+
+Refresh the game to restore first-person rendering for the RPG, support gun, quiet pistol, crossbow, grenade launcher, marksman rifle and thrown grenades. The browser build is 7.0.1. Rooms keep the 7.0 compatibility identifier, and saved games use the existing format.
+
+The source includes a regression test for these seven items while moving and stationary. With Python Playwright and its Chromium browser installed, run `python3 equipment-smoke.py Team-313.html` and repeat with `--webgl`. Each run checks 14 canvas cases. The build field in these reports is the network identifier. Run `bash run-v7-suites.sh` for the 17 Node suites.
 
 ## 7.0 · Campaign and co-op review
 
@@ -304,7 +310,7 @@ Use WASD or the arrow keys to move. Press R to reload and P to pause. Tap the th
 
 ## Testing the source package
 
-Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v7.0/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
+Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v7.0.1/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
 
 ```sh
 node precision-check.cjs

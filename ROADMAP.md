@@ -52,6 +52,8 @@ The draft predates the 6.1 controls release. Complete its remaining precision wo
 
 ## Release log
 
+- **7.0.1** Fixed a first-person equipment rendering error and added CPU and WebGL canvas regression checks. Physical two-device testing remains open.
+
 - **7.0** Campaign and co-op review. See the [player guide](README.md) for controls and details.
 - **6.9** Adaptive rendering and room diagnostics. See the [player guide](README.md) for controls and details.
 - **6.8** Squad leader and portable checkpoints. See the [player guide](README.md) for controls and details.
