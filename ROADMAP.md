@@ -27,6 +27,11 @@ The draft predates the 6.1 controls release. Complete its remaining precision wo
 - Test each of the seven chapter transitions with two and four players. Carry the room forward only when everyone has reached the results. Allow any member to stop the countdown. Keep a manual ready check after an interruption. Stop at a defeat or Chapter 8.
 - Preserve the existing save formats. Report network round-trip times separately from the delay before an action is confirmed. Use real iPad and controller trials before making a hardware performance claim.
 
+## Release log
+
+- **6.3** Enemy squads and last sightings. See the [player guide](README.md) for controls and details.
+- **6.2** Shooting precision and shared campaign countdowns. The room service and two browser clients were tested with simulated wins.
+
 ## Delivery sequence
 
 | Milestone | Work | Evidence required before moving on |
