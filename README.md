@@ -1,8 +1,12 @@
-# Team 313 6.4
+# Team 313 6.5
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
 
 [Campaign roadmap and validation criteria](ROADMAP.md)
+
+## 6.5 · Sound and weapon handling
+
+Listen for snow, grit, metal, stone and earth underfoot. Walls muffle nearby sounds. Rear sounds lose brightness even in mono. Engines and rotors follow vehicles. Storm comes up to aim faster than Pulse, while a long scope takes longer to settle.
 
 ## 6.4 · Movement and vaults
 
@@ -272,7 +276,7 @@ Use WASD or the arrow keys to move. Press R to reload and P to pause. Tap the th
 
 ## Testing the source package
 
-Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v6.4/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
+Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v6.5/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
 
 ```sh
 node precision-check.cjs
