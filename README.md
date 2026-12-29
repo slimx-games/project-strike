@@ -1,8 +1,12 @@
-# Team 313 6.3
+# Team 313 6.4
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
 
 [Campaign roadmap and validation criteria](ROADMAP.md)
+
+## 6.4 · Movement and vaults
+
+Sprint forward and jump against a low, narrow barrier to vault it. A blocked landing keeps you on top if there is headroom. Boots follow ramps and roofs. Strafing shifts your weight, hits briefly fold the torso and camera motion eases you into and out of a vehicle.
 
 ## 6.3 · Enemy squads and last sightings
 
@@ -268,7 +272,7 @@ Use WASD or the arrow keys to move. Press R to reload and P to pause. Tap the th
 
 ## Testing the source package
 
-Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v6.3/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
+Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v6.4/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
 
 ```sh
 node precision-check.cjs
