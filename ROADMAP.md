@@ -29,6 +29,7 @@ The draft predates the 6.1 controls release. Complete its remaining precision wo
 
 ## Release log
 
+- **6.9** Adaptive rendering and room diagnostics. See the [player guide](README.md) for controls and details.
 - **6.8** Squad leader and portable checkpoints. See the [player guide](README.md) for controls and details.
 - **6.7** Missions that respond to the squad. See the [player guide](README.md) for controls and details.
 - **6.6** Shadow City signal exchange. See the [player guide](README.md) for controls and details.

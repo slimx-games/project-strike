@@ -1,8 +1,14 @@
-# Team 313 6.8
+# Team 313 6.9
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
 
 [Campaign roadmap and validation criteria](ROADMAP.md)
+
+## 6.9 · Adaptive rendering and room diagnostics
+
+On Auto graphics, the game reduces distant decoration and render resolution when frames keep taking too long. Text, controls, cover and hit detection keep their own resolution and rules. Smaller graphics uploads and paced host updates reduce the work in busy rooms. Discrete actions and their confirmations retain priority.
+
+Turn on FPS in Settings, play a sector, then pause. Frame P50 is the median and P95 is the time that 95% of frames meet. Values of 500+ ms share the top bin. The longest frame and stalls over 100 ms are also shown. Room diagnostics separate peer and relay round trips from the guest's action confirmations over the latest 128 samples per path. Expired actions count unconfirmed commands removed from the guest queue. They cannot detect every lost touch. Sent KiB/s counts outgoing gameplay data including repeated copies, excluding voice, headers and lobby traffic. Diagnostics stay in memory and reset on a new match or FPS toggle.
 
 ## 6.8 · Squad leader and portable checkpoints
 
@@ -290,7 +296,7 @@ Use WASD or the arrow keys to move. Press R to reload and P to pause. Tap the th
 
 ## Testing the source package
 
-Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v6.8/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
+Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v6.9/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
 
 ```sh
 node precision-check.cjs
