@@ -1,6 +1,10 @@
-# Team 313 5.4
+# Team 313 5.5
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 5.5 · Two weapons, two jobs
+
+Pick a primary and backup in Weapon pair before deployment. Q, Y, triangle or the touch switch alternates the pair. RPG has its own control from chapter four. Try Pulse for steady fire, Whisper to avoid raising the alarm, or the long-range sniper for open sightlines. Classic modes and the Valley use Pulse, suppressed Storm or sniper Nova. Try a recoil stock or quick sling. Loaded rounds stay in the gun when switching. Shotguns reload one shell at a time and can fire partway through. All weapons remain available at the range.
 
 ## 5.4 · Breakable cover
 
@@ -20,7 +24,7 @@ The area around the crosshair stays clear. The orange row under the minimap give
 
 Each orange armor segment represents one remaining RPG hit. The weapon prompt shows the range limit of 135 m, blocked sightlines, shield status and available rockets. Equip the RPG with X, K for the second keyboard player, D-pad down on a controller or the highlighted RPG button on touchscreens. Realistic mode has no respawns. Check the briefing or pause menu for the current sector rules and radio interference.
 
-Red Canyon now has irregular sandstone formations, shaded outposts, rock debris and desert plants. The collision system uses the same faces as the visible rock. Nearby ground detail streams in as you move. All players should refresh to 5.4 before joining a room.
+Red Canyon now has irregular sandstone formations, shaded outposts, rock debris and desert plants. The collision system uses the same faces as the visible rock. Nearby ground detail streams in as you move. All players should refresh to 5.5 before joining a room.
 
 ## 5.0 · Last Light
 
@@ -28,7 +32,7 @@ Choose the order of the three strongholds in Valley Campaign. East Base gives a 
 
 After all three captures, choose Last Light. You can optionally link three beacons first to reduce the jammer's health and remove one ambush. Hold the tunnel, stop the moving truck before it escapes, secure its cargo on foot and escort it to South Camp. Stay within 14 m to keep it moving. Extract to finish. A failed operation leaves previous captures intact.
 
-Refresh every device to 5.4 before joining. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
+Refresh every device to 5.5 before joining. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
 
 On a tablet, enable FPS in Settings before launch. The pause menu shows median FPS, time sampled and the percentage of frames within 40 ms. These measurements stay on your device. The test target is 30 FPS or better with at least 95% of frames within 40 ms over 30 minutes. Use Auto graphics. A high Relay reading indicates network delay even when the frame rate is good.
 
