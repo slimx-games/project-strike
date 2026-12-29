@@ -1,6 +1,14 @@
-# Team 313 6.0
+# Team 313 6.1
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
+
+## 6.1 · Controls and squad reliability
+
+Refresh every device before joining. Hold the right mouse button to aim and press the left to fire. Settings includes separate look and aim sensitivity, toggle aim and remappable controls. On touchscreens, tap the three dots for extra campaign actions. Choose Play on two devices to start an online room.
+
+In Stealth, guards investigate gunfire inside hearing range. A clear sighting can still end the mission. Map changes preserve a chosen timer. The drone planner separates the active route from your draft. In a helicopter, look for Clear below before landing.
+
+Private duels wait for a disconnected opponent unless you choose to play against the CPU. Short inputs are retried until the host confirms them or they expire. The first network reading measures the connection. A check mark shows the time to confirm a recent action. Slow networks can still delay play.
 
 ## 6.0 · Hold the Valley
 
@@ -44,7 +52,7 @@ The area around the crosshair stays clear. The orange row under the minimap give
 
 Each orange armor segment represents one remaining RPG hit. The weapon prompt shows the range limit of 135 m, blocked sightlines, shield status and available rockets. Equip the RPG with X, K for the second keyboard player, D-pad down on a controller or the highlighted RPG button on touchscreens. Realistic mode has no respawns. Check the briefing or pause menu for the current sector rules and radio interference.
 
-Red Canyon now has irregular sandstone formations, shaded outposts, rock debris and desert plants. The collision system uses the same faces as the visible rock. Nearby ground detail streams in as you move. All players should refresh to 6.0 before joining a room.
+Red Canyon now has irregular sandstone formations, shaded outposts, rock debris and desert plants. The collision system uses the same faces as the visible rock. Nearby ground detail streams in as you move. All players should refresh to 6.1 before joining a room.
 
 ## 5.0 · Last Light
 
@@ -52,7 +60,7 @@ Choose the order of the three strongholds in Valley Campaign. East Base gives a 
 
 After all three captures, choose Last Light. You can optionally link three beacons first to reduce the jammer's health and remove one ambush. Hold the tunnel, stop the moving truck before it escapes, secure its cargo on foot and escort it to South Camp. Stay within 14 m to keep it moving. Extract to finish. A failed operation leaves previous captures intact.
 
-Refresh every device to 6.0 before joining. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
+Refresh every device to 6.1 before joining. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
 
 On a tablet, enable FPS in Settings before launch. The pause menu shows median FPS, time sampled and the percentage of frames within 40 ms. These measurements stay on your device. The test target is 30 FPS or better with at least 95% of frames within 40 ms over 30 minutes. Use Auto graphics. A high Relay reading indicates network delay even when the frame rate is good.
 
@@ -222,7 +230,15 @@ Find 49 intel files and open the service record from your badge to see medals, w
 
 | Action | Keyboard | Shared keyboard P1 / P2 | Xbox or PS5 |
 | --- | --- | --- | --- |
-| Fire | Mouse or F | F / Enter | RT or R2 |
+| Fire | Left mouse or F | F / Enter | RT or R2 |
+| Aim | Right mouse or left Ctrl | Left Ctrl / right Ctrl | LT or L2 |
+| Reload | R | R / right Shift | X or □ |
+| Jump or climb | Space | Space / slash | A or ✕ |
+| Crouch or descend | C | C / semicolon | B or ○ |
+| Special | E | G / period | RB or R1 |
+| Sprint | Shift | Shift / Numpad 8 | Full stick forward in campaign, left stick click elsewhere |
+| Quick play camera | V | V / backslash | LB or L1 |
+| Map or flight plan | M or F2 | F2 | Hold LB or L1 and press D-pad left |
 | Switch weapon | Q | T / comma | Y or △ |
 | Knife | B | B / M | Right stick click |
 | Grenade | H | H / N | D-pad up |
@@ -231,10 +247,10 @@ Find 49 intel files and open the service record from your badge to see medals, w
 | Interact or hold to revive | I | L / I | LB or L1 |
 | Go prone | U | U / J | Left stick click |
 | Night or thermal vision | Y | Y / ] | D-pad right |
-| Mark target | G | 1 / semicolon | View or Create |
+| Mark target | G | 1 / apostrophe | View or Create |
 | Campaign camera | V | V / backslash | Aim + LB or L1 |
 
-Use WASD or the arrow keys to move. Press R to reload and P to pause. Touch buttons appear as equipment unlocks. See **Settings** for more controls.
+Use WASD or the arrow keys to move. Press R to reload and P to pause. Tap the three dots to access secondary actions in the campaign. Open **Settings → Controls** to choose a mode, view the current bindings or reassign a key. On a shared keyboard, P2 uses the up and down arrows for movement, left and right arrows to turn and Numpad 7 and 9 to strafe. On touch-only devices choose **Play on two devices** or connect two controllers.
 
 ## Credits
 
