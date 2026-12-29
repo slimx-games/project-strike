@@ -4,7 +4,30 @@ Reviewed against the [6.1 release](https://github.com/slimx-games/project-strike
 
 **Goal for 7.0** — Make all eight chapters worth replaying with a squad. A player should be able to explain why a shot landed, why a patrol found them and what their team can try differently next time.
 
-## Verified baseline
+## Release review for 7.0
+
+| Area | Evidence | Still to verify |
+| --- | --- | --- |
+| Eight chapters | Scripted solo and two-player objectives, 49 sectors and 156 waves. Reloaded a solo checkpoint in Chapter 5. | Full unassisted solo and co-op playthroughs for pacing and difficulty |
+| Rooms | Two- and four-player transitions, host changes, seat recovery, reordered inputs and interrupted countdowns in automated tests. Browser clients reached the next sector together through the hosted room service. | Separate physical devices on mixed networks and a live voice call |
+| Controls and languages | Input simulations, control screens in Dutch, English and Arabic, and a check of guest weapon previews against host state | Physical PS5 and Xbox controllers, native-speaker review and blind listening tests |
+| Frame time | Bounded P50 and P95 counters and a repeatable CPU rendering comparison | Sustained hardware and thermal results on iPad |
+
+The 6.9 browser trial used one Chromium session with a tablet view at 820 × 760 and three phone views at 390 × 844. The four clients shared the same machine and used software rendering. In roughly a minute of play the host recorded P50 and P95 frame times in the 500+ ms bucket. Two guest weapon changes took 2.94 s and 2.80 s to confirm. All four advanced together after a scripted sector clear. This setup missed the performance target. A short browser trial cannot establish sustained tablet performance.
+
+In a follow-up 7.0 test, two touch layouts ran side by side in Chromium with the hosted relay and CPU rendering. The phone recorded the following during 48 seconds of gameplay, including startup. The four weapon changes included two simulated actions and two clicks on the on-screen Switch button. Both clients reached Chapter 4 after a scripted Chapter 3 victory.
+
+| Phone measurement | Median | P95 |
+| --- | ---: | ---: |
+| Frame time | 67 ms | 500+ ms |
+| Relay round trip | 323 ms | 764 ms |
+| Weapon command confirmation | 1,488 ms | 1,938 ms |
+
+The phone reported 15 median FPS, 28.3% of frames within 40 ms and zero expired commands. The local weapon preview can start before confirmation. It does not shorten the server round trip. The two trials used different numbers of clients, so the timings cannot establish an improvement between releases.
+
+For device acceptance, use four physical devices, Auto graphics, FPS enabled and a private campaign. Record the model, OS, browser, host, network path and room size. At five and thirty minutes, pause and record frame P50 and P95, the longest frame, stalls, peer or relay round trips, confirmed action times, expired actions and any touches that never registered. Note changes in heat and brightness and repeat with a different host. The target is a median of at least 30 FPS and at least 95% of frames within 40 ms. Check that the host actually applies every confirmed swap.
+
+## Historical baseline
 
 | Topic | What 6.1 actually does |
 | --- | --- |
@@ -29,6 +52,7 @@ The draft predates the 6.1 controls release. Complete its remaining precision wo
 
 ## Release log
 
+- **7.0** Campaign and co-op review. See the [player guide](README.md) for controls and details.
 - **6.9** Adaptive rendering and room diagnostics. See the [player guide](README.md) for controls and details.
 - **6.8** Squad leader and portable checkpoints. See the [player guide](README.md) for controls and details.
 - **6.7** Missions that respond to the squad. See the [player guide](README.md) for controls and details.
@@ -38,9 +62,9 @@ The draft predates the 6.1 controls release. Complete its remaining precision wo
 - **6.3** Enemy squads and last sightings. See the [player guide](README.md) for controls and details.
 - **6.2** Shooting precision and shared campaign countdowns. The room service and two browser clients were tested with simulated wins.
 
-## Delivery sequence
+## Delivery sequence and acceptance goals
 
-| Milestone | Work | Evidence required before moving on |
+| Milestone | Work | Validation goal |
 | --- | --- | --- |
 | 6.2 | Shooting precision, recoil, reload motion and continuous private campaigns | Repeatable target tests, uninterrupted chapters, manual fallback, old clients and refreshed seats |
 | 6.3 | Scouts investigate, commanders share last known sightings, assault units flank, medics and engineers support | Patrols lose contact after cover breaks sight. Test blocked paths and interrupted calls. |
@@ -102,4 +126,4 @@ Suggested allocation of development effort, subject to playtests and reliability
 - [Special Ops progression](https://www.callofduty.com/blog/2022/10/call-of-duty-modern-warfare-II-launch-progression-overview-ranks) describes roles and performance rewards.
 - [Valve on adaptive pacing](https://cdn.akamai.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf#page=78) explains how to vary the timing of encounters while keeping their difficulty separate.
 
-These references inform the design principles. Team 313 uses its own characters, locations and missions. Future milestones are proposals, with no release dates implied.
+These references inform the design principles. Team 313 uses its own characters, locations and missions. Chapters 9–12 and releases after 7.0 remain proposals.

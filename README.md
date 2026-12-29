@@ -1,8 +1,16 @@
-# Team 313 6.9
+# Team 313 7.0
 
 [Play in your browser](https://slimx-games.github.io/project-strike/) or download `index.html` and open it locally on a desktop. No game account is required. Choose English, Dutch or Arabic from the globe in the lobby.
 
 [Campaign roadmap and validation criteria](ROADMAP.md)
+
+## 7.0 · Campaign and co-op review
+
+Refresh every device before joining. In first person, switching weapons as a guest starts the draw animation immediately. The selected name appears with an ellipsis until the host confirms it. Ammunition, damage and firing still follow the host. If the command expires, check the selected weapon before trying again. A slow relay can still delay confirmation.
+
+To play all eight chapters together, choose Campaign → Online, create a private room and share the invitation. After a win, leave the game visible for the next chapter countdown. The existing saves, roles and default names Ali, Hashim, Hadi and Noor are preserved.
+
+Scripted checks cover solo and co-op progression, checkpoint recovery and all seven chapter transitions. Physical iPad performance and full human playthroughs still need verification. See the roadmap for the test results and outstanding checks.
 
 ## 6.9 · Adaptive rendering and room diagnostics
 
@@ -40,7 +48,7 @@ Guards search separate areas around your last known position. Break sight to esc
 
 Choose Settings → Aim assist. Auto helps on touch, controller and keyboard and switches off with a locked mouse. Off, Light and Standard override Auto. In Campaign → Firing range, watch the line below the title for the hit area, distance and accuracy. “Assisted” means the game corrected a near miss. A direct head hit earns 32% extra damage with single-projectile guns. Limb damage is 76% of torso damage. Shotgun pellets, explosives, vehicles and melee use their own rules.
 
-In a private Campaign room with two to four players on 6.2, a win in Chapters 1–7 starts a ten-second countdown once everyone has received the result. Keep the game visible. Anyone can choose Hold here to stop the countdown for everyone. The host can then select Next chapter or Rematch, guests ready up and the host selects Start. Leave room disconnects you. Public rooms, mixed versions and interrupted groups use the manual flow. Defeat and the finale never auto-advance.
+In a private Campaign room with two to four players using the same current version, a win in Chapters 1–7 starts a ten-second countdown once everyone has received the result. Keep the game visible. Anyone can choose Hold here to stop the countdown for everyone. The host can then select Next chapter or Rematch, guests ready up and the host selects Start. Leave room disconnects you. Public rooms, mixed versions and interrupted groups use the manual flow. Defeat and the finale never auto-advance.
 
 ## 6.1 · Controls and squad reliability
 
@@ -92,7 +100,7 @@ The area around the crosshair stays clear. The orange row under the minimap give
 
 Each orange armor segment represents one remaining RPG hit. The weapon prompt shows the range limit of 135 m, blocked sightlines, shield status and available rockets. Equip the RPG with X, K for the second keyboard player, D-pad down on a controller or the highlighted RPG button on touchscreens. Realistic mode has no respawns. Check the briefing or pause menu for the current sector rules and radio interference.
 
-Red Canyon now has irregular sandstone formations, shaded outposts, rock debris and desert plants. The collision system uses the same faces as the visible rock. Nearby ground detail streams in as you move. All players should refresh to 6.2 before joining a room.
+Red Canyon now has irregular sandstone formations, shaded outposts, rock debris and desert plants. The collision system uses the same faces as the visible rock. Nearby ground detail streams in as you move. All players should refresh the game before joining a room.
 
 ## 5.0 · Last Light
 
@@ -100,7 +108,7 @@ Choose the order of the three strongholds in Valley Campaign. East Base gives a 
 
 After all three captures, choose Last Light. You can optionally link three beacons first to reduce the jammer's health and remove one ambush. Hold the tunnel, stop the moving truck before it escapes, secure its cargo on foot and escort it to South Camp. Stay within 14 m to keep it moving. Extract to finish. A failed operation leaves previous captures intact.
 
-Refresh every device to 6.2 before joining. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
+Use the same current version on every device. In Open World → Valley Campaign, choose Online with friends. Share the private link or QR code, then have guests select Ready. Keep your campaign recovery key private. Return as the owner to invite your squad again. On iPad start in landscape with Auto graphics.
 
 On a tablet, enable FPS in Settings before launch. The pause menu shows median FPS, time sampled and the percentage of frames within 40 ms. These measurements stay on your device. The test target is 30 FPS or better with at least 95% of frames within 40 ms over 30 minutes. Use Auto graphics. A high Relay reading indicates network delay even when the frame rate is good.
 
@@ -182,7 +190,7 @@ On browsers without hardware acceleration, Auto adjusts the 3D resolution indepe
 3. Guests choose **Ready up**. The host chooses **Start**. Each device has its own full screen. Keep the game tab open.
 4. After a private chapter win, wait for the countdown or choose **Hold here**. To continue manually, choose **Next chapter** as host, have guests ready up again and press **Start**. Other modes offer a rematch. Use **Leave room** only when you want to disconnect.
 
-**Two campaigns use different saves.** Choose **Campaign → Online** for the eight chapters. Select a chapter, choose **Create room**, confirm the setup with **Create room**, then share the invitation. The chapter campaign saves progress in each browser when storage is available. For the separate persistent world, choose **Open World → Valley Campaign → Online with friends**. Keep the owner's recovery key private.
+**Two campaigns use different saves.** Choose **Campaign → Online** for the eight chapters. Select a chapter, choose **Create room**, confirm the setup with **Create room**, then share the invitation. The chapter campaign saves progress in each browser when storage is available. To copy a sector to another device use **Multiplayer → Squad checkpoint**. That opens a new room, so share a new invitation. For the separate persistent world, choose **Open World → Valley Campaign → Online with friends**. Keep the owner's recovery key private.
 
 | Mode | Online players | Joining |
 | --- | --- | --- |
@@ -296,15 +304,26 @@ Use WASD or the arrow keys to move. Press R to reload and P to pause. Tap the th
 
 ## Testing the source package
 
-Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v6.9/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
+Unzip the [source package](https://github.com/slimx-games/project-strike/releases/download/v7.0/Team-313.zip) and run these commands with Node.js 24 or later from the extracted directory.
 
 ```sh
 node precision-check.cjs
 node series-check.cjs
 node rooms-check.cjs
+node campaign-check.cjs
+node road-check.cjs
 ```
 
-The first test covers hit geometry, aim assistance and feedback. The second simulates chapter victories in two- and four-player rooms, checks all seven transitions and tests interruptions. The third covers other modes and room recovery. They run locally against the packaged game and room code. Physical controllers, real tablet frame rates and internet latency need separate live checks.
+The first test covers hit geometry, aim assistance and feedback. The second simulates chapter victories in two- and four-player rooms, checks all seven transitions and tests interruptions. The third covers other modes and room recovery. The fourth runs the eight chapters with scripted combat and checks a fresh load of a Chapter 5 save. The fifth checks the features from 6.3 through 7.0. They run locally against the packaged game and room code. Physical controllers, real tablet frame rates and internet latency need separate live checks.
+
+To run all 17 suites from Bash, use the following loop in the same folder.
+
+```bash
+for test in road-check evolution campaign-check updates lastlight-check team-check input-check quality-check precision-check series-check navigation-check rooms-check route-check checkpoint clarity-check upgrade-check check
+do
+  node --unhandled-rejections=strict "$test.cjs" || exit 1
+done
+```
 
 ## Credits
 
