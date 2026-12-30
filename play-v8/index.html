@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Team 313 · v8 browser edition</title>
+<meta name="description" content="Play the Team 313 v8 preview in your browser, solo or with more windows on one computer.">
+<link rel="stylesheet" href="style.css?v=bba633b94d"><script defer src="qr.js?v=c390061f0f"></script><script defer src="app.js?v=9e4808b6e7" data-room="room.js?v=852fd781f9" data-play="play.html?v=ba8c19eff2"></script>
+</head>
+<body>
+<header><div class="brand"><i></i> TEAM 313</div><nav><button data-lang="en" aria-pressed="true">EN</button><button data-lang="nl" aria-pressed="false">NL</button><button data-lang="ar" aria-pressed="false">عربي</button></nav></header>
+<main>
+<section class="intro">
+<p class="tag" data-i="tag"></p>
+<h1 data-i="title"></h1><p id="intro" data-i="intro"></p>
+<a href="https://slimx-games.github.io/project-strike/" rel="noreferrer" data-i="play"></a>
+</section>
+<section class="card">
+<div class="eyebrow"><span id="status" role="status"></span><b>8.0 DEV · 01 · WEB</b></div>
+<div id="pre">
+<div id="routes" class="row"><button id="create" data-i="create"></button><button id="guest" data-i="guest"></button><button id="quick" data-i="quick" hidden></button></div>
+<h2 id="heading"></h2>
+<p id="info"></p>
+<div id="settings">
+<div class="row"><label><span data-i="mode"></span><select id="mode"></select></label><label><span data-i="seats"></span><select id="size"></select></label></div>
+<label id="maprow"><span data-i="map"></span><select id="map"></select></label>
+<div class="row" id="arenaOptions"><label><span data-i="timer"></span><select id="minutes"><option>5</option><option selected>10</option><option>15</option><option>30</option><option value="0">∞</option></select></label>
+<label><span data-i="difficulty"></span><select id="diff"></select></label></div>
+<details id="advanced"><summary data-i="options"></summary>
+<label><span data-i="entry"></span><select id="entry"></select></label>
+<label class="check"><input type="checkbox" id="realistic"><span data-i="realism"></span></label>
+<label class="check"><input type="checkbox" id="hardcore"><span data-i="hardcore"></span></label>
+<label class="check"><input type="checkbox" id="plus"><span data-i="plus"></span></label>
+</details></div>
+<label id="resumeRow" hidden><span data-i="saveCode"></span><input id="restore" type="password" dir="ltr" maxlength="32" autocomplete="off"></label>
+<label id="hostrow"><span id="keylabel"></span><input id="key" dir="ltr" type="password" maxlength="32" autocomplete="off" spellcheck="false"></label>
+<button class="main" id="join" disabled></button>
+</div>
+<div id="live" hidden>
+<h2 id="team"></h2><ul id="seats"></ul>
+<output id="result" hidden></output>
+<div id="equipment"><div class="row"><label><span data-i="arm"></span><select id="arm"></select></label><label><span data-i="secondary"></span><select id="side"></select></label></div>
+<p id="tip"></p><label class="check" id="suppress"><input type="checkbox" id="quiet"><span data-i="suppress"></span></label><div class="row"><label><span data-i="role"></span><select id="role"></select></label><label><span data-i="operator"></span><select id="op"></select></label></div></div>
+<div class="row"><button id="share" data-i="share" hidden></button><button id="lock"></button></div>
+<div id="qrPanel" hidden><div id="qr"></div><input id="manual" readonly dir="ltr" aria-label="Invitation"></div>
+<div class="row"><button id="ready" class="main" data-i="ready"></button><button id="hold" data-i="hold"></button></div>
+<button id="launch" class="main"></button>
+<button id="measure" data-i="measure"></button>
+<output id="score" dir="ltr">0 / 100</output>
+<details id="backup" hidden><summary data-i="recoveryLabel"></summary><p data-i="helpSave"></p><input id="recovery" dir="ltr" readonly aria-label="Recovery code"></details>
+<details id="squadTools"><summary data-i="tools"></summary><div id="others"></div></details>
+<button id="leave" data-i="leave"></button>
+</div>
+<p id="message" role="alert"></p>
+<small data-i="privacy"></small>
+</section>
+</main><footer><span>TEAM 313 &nbsp; / &nbsp; PREVIEW</span><span id="host" dir="ltr"></span></footer>
+<div id="game" hidden></div>
+<output id="audioStatus" role="status" hidden></output>
+<div id="wait" hidden><span id="waitText" role="status"></span><button id="leaveMatch" data-i="leave"></button></div>
+<div id="sound" hidden><button id="mic"></button><button id="ptt" data-i="ptt"></button><meter id="voiceMeter" min="0" max="1" value="0" hidden></meter></div>
+</body></html>

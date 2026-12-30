@@ -8,9 +8,11 @@
 
 ## v8 multiplayer preview · 8.0-dev.1
 
-[Setup guide in English, Dutch and Arabic](https://slimx-games.github.io/project-strike/v8.html) · [Download the v8 preview ZIP](https://github.com/slimx-games/project-strike/raw/main/Team-313-v8-Preview.zip)
+[**Play v8 in your browser**](https://slimx-games.github.io/project-strike/play-v8/) · [Setup guide in English, Dutch and Arabic](https://slimx-games.github.io/project-strike/v8.html) · [Download the v8 preview ZIP](https://github.com/slimx-games/project-strike/raw/main/Team-313-v8-Preview.zip)
 
-Try a server-run campaign in two browser windows on one computer. Close the creator’s window and the remaining squad can continue. The preview includes checkpoint recovery, a two-weapon loadout for each player, optional squad voice and the server and client source.
+The browser edition needs no installation. The v8 room, rules and saves run inside your browser, so you can play solo or open invitations in more windows of the same browser. It cannot connect different devices. Its [source and build steps](play-v8/source/README.md) use the preview package below.
+
+The preview package runs the same room on a local server. Try a server-run campaign in two browser windows on one computer. Close the creator’s window and the remaining squad can continue. The preview includes checkpoint recovery, a two-weapon loadout for each player, optional squad voice and the server and client source.
 
 1. Install Node.js 24 with npm. Unzip **Team-313-v8-Preview.zip**.
 2. Run `Start-Team-313.cmd` on Windows or `Start-Team-313.command` on macOS. On Linux, run `npm ci --include=dev --ignore-scripts` followed by `npm run dev` in the extracted folder.

@@ -30,6 +30,7 @@ p,li{color:var(--s)}
 a{color:var(--m);text-underline-offset:4px}
 a.download{display:flex;align-items:center;justify-content:center;gap:13px;padding:15px 20px;background:var(--a);color:#07141d;text-decoration:none;border-radius:4px;margin:27px 0 10px;text-align:center}
 a.download:hover{background:#ffb573}
+a.second{background:none;color:var(--m);border:1px solid var(--line)}a.second:hover{background:#091621d9;border-color:var(--m)}
 small{display:block;color:var(--s);text-align:center;font-size:13px}
 aside{background:#0b1924ed;border:1px solid var(--line);border-top:4px solid var(--a);padding:clamp(20px,3vw,40px);box-shadow:0 24px 80px #02090f44}
 ol{list-style:none;padding:0;counter-reset:n;margin:0}
@@ -51,11 +52,13 @@ html[dir=rtl] body::before{transform:scaleX(-1)}
 <div class="tag" dir="ltr">V8 &nbsp; / &nbsp; 8.0-DEV.1</div>
 <h1 data-i="0">Multiplayer preview</h1>
 <p class="lead" data-i="1">Try a campaign in two browser windows on one computer. Close the creator’s window and the squad can keep going.</p>
-<a class="download" href="./Team-313-v8-Preview.zip" download><svg width="20" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></svg><span data-i="2">Download v8 preview</span></a>
+<a class="download" href="./play-v8/"><span data-i="11">Play v8 in your browser</span></a>
+<p data-i="12">Solo, or a squad in several windows on this computer. Nothing to install.</p>
+<a class="download second" href="./Team-313-v8-Preview.zip" download><svg width="20" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></svg><span data-i="2">Download v8 preview</span></a>
 <small dir="ltr">ZIP &nbsp; · &nbsp; 20.9 MB &nbsp; · &nbsp; Windows / macOS / Linux</small>
 </section>
 <aside>
-<h2 data-i="3">Start a local match</h2>
+<h2 data-i="3">Run the local server</h2>
 <ol>
 <li><span data-i="4">Install <bdi>Node.js 24</bdi> with npm. Unzip the entire download.</span></li>
 <li><span data-i="5">Run <bdi>Start-Team-313.cmd</bdi> on Windows or <bdi>Start-Team-313.command</bdi> on Mac. Linux instructions are in the README.</span></li>
@@ -69,9 +72,9 @@ html[dir=rtl] body::before{transform:scaleX(-1)}
 <footer><span dir="ltr">TEAM 313 &nbsp; / &nbsp; V8</span><a href="https://github.com/slimx-games/project-strike/releases" data-i="10">Release notes on GitHub</a></footer>
 <script>
 const texts=Array.from(document.querySelectorAll('[data-i]')),buttons=Array.from(document.querySelectorAll('nav button'))
-const langText={en:texts.map(element=>element.innerHTML),
- nl:['Multiplayer testen','Speel een campagne in twee browservensters op één computer. Als de maker het venster sluit, kan het team doorspelen.','Download de proefversie','Start een lokaal spel','Installeer <bdi>Node.js 24</bdi> met npm. Pak het hele ZIP-bestand uit.','Start <bdi>Start-Team-313.cmd</bdi> op Windows of <bdi>Start-Team-313.command</bdi> op een Mac. Zie de README voor Linux.','Open <bdi>http://127.0.0.1:3130</bdi>. Maak een kamer voor twee spelers en kopieer de uitnodiging.','Open de uitnodiging in een tweede venster op deze computer. Kies in beide vensters Gereed en daarna in het eerste Inzetten.','Online kamers voor v8 zijn nog in ontwikkeling. Gebruik op een iPad of verschillende apparaten de stabiele versie.','Speel in je browser','Versiegeschiedenis op GitHub'],
- ar:['تجربة اللعب الجماعي','جرّب الحملة في نافذتين للمتصفح على جهاز كمبيوتر واحد. يمكن للفريق متابعة اللعب إذا أغلق منشئ الغرفة نافذته.','نزّل النسخة التجريبية','ابدأ مباراة محلية','ثبّت <bdi>Node.js 24</bdi> مع npm وفك ضغط الملف بالكامل.','شغّل <bdi>Start-Team-313.cmd</bdi> على ويندوز أو <bdi>Start-Team-313.command</bdi> على ماك. تعليمات لينكس في ملف README.','افتح <bdi>http://127.0.0.1:3130</bdi> وأنشئ غرفة للاعبين ثم انسخ الدعوة.','افتح الدعوة في نافذة ثانية على الكمبيوتر نفسه. اختر جاهز في النافذتين ثم انطلاق في النافذة الأولى.','غرف الإصدار الثامن عبر الإنترنت ما زالت قيد التطوير. استخدم الإصدار المستقر على آيباد أو عند اللعب من أجهزة مختلفة.','العب في المتصفح','ملاحظات الإصدار على GitHub']}
+const langText={en:texts.reduce((list,element)=>{list[element.dataset.i]=element.innerHTML;return list},[]),
+ nl:['Multiplayer testen','Speel een campagne in twee browservensters op één computer. Als de maker het venster sluit, kan het team doorspelen.','Download de proefversie','Start de lokale server','Installeer <bdi>Node.js 24</bdi> met npm. Pak het hele ZIP-bestand uit.','Start <bdi>Start-Team-313.cmd</bdi> op Windows of <bdi>Start-Team-313.command</bdi> op een Mac. Zie de README voor Linux.','Open <bdi>http://127.0.0.1:3130</bdi>. Maak een kamer voor twee spelers en kopieer de uitnodiging.','Open de uitnodiging in een tweede venster op deze computer. Kies in beide vensters Gereed en daarna in het eerste Inzetten.','Online kamers voor v8 zijn nog in ontwikkeling. Gebruik op een iPad of verschillende apparaten de stabiele versie.','Speel in je browser','Versiegeschiedenis op GitHub','Speel v8 in je browser','Alleen, of met een team in meerdere vensters op deze computer. Je hoeft niets te installeren.'],
+ ar:['تجربة اللعب الجماعي','جرّب الحملة في نافذتين للمتصفح على جهاز كمبيوتر واحد. يمكن للفريق متابعة اللعب إذا أغلق منشئ الغرفة نافذته.','نزّل النسخة التجريبية','شغّل الخادم المحلي','ثبّت <bdi>Node.js 24</bdi> مع npm وفك ضغط الملف بالكامل.','شغّل <bdi>Start-Team-313.cmd</bdi> على ويندوز أو <bdi>Start-Team-313.command</bdi> على ماك. تعليمات لينكس في ملف README.','افتح <bdi>http://127.0.0.1:3130</bdi> وأنشئ غرفة للاعبين ثم انسخ الدعوة.','افتح الدعوة في نافذة ثانية على الكمبيوتر نفسه. اختر جاهز في النافذتين ثم انطلاق في النافذة الأولى.','غرف الإصدار الثامن عبر الإنترنت ما زالت قيد التطوير. استخدم الإصدار المستقر على آيباد أو عند اللعب من أجهزة مختلفة.','العب في المتصفح','ملاحظات الإصدار على GitHub','العب الإصدار الثامن في المتصفح','منفرداً أو مع فريق في عدة نوافذ على هذا الجهاز. لا حاجة إلى تثبيت أي شيء.']}
 function render(code){
  document.documentElement.lang=code
  document.documentElement.dir=code==='ar'?'rtl':'ltr'
